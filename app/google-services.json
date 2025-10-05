@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217106942567",
+    "project_id": "homefix-459bb",
+    "storage_bucket": "homefix-459bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217106942567:android:1079ee6b2baed896a8a2c2",
+        "android_client_info": {
+          "package_name": "com.example.homefix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeBMKGxhBf5D40d6wajica3-L79r5gi_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
